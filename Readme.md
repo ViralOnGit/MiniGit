@@ -3,10 +3,6 @@
 
 > A simplified version control system built in C++ that mimics the basic functionality of Git.
 
-**⚠️ Important:**  MakeFile is not created, as I was lastly arranging the files in MakeFile, but it was throwing unusual errors and 
-                    I had no time left to organise it as MakeFile and I sincerely apologise for that.
----
-
 ## Implemented Functionalities
 
 ### 1. Initialize Repository
